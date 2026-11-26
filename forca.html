@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forca</title>
+</head>
+<body>
+    <h1>Forca</h1>
+    <p>Senha: <strong id="codigo"></strong></p>
+    <p>Tentativas de palavra: <span id="tentativas">5</span></p>
+    <p>Tentativas Invalidas: <span id="descartados"></span></p>
+    <button id="btn-reiniciar">Reiniciar</button>
+    <!-- Estrutura da Forca -->
+<svg height="250" width="200" style="stroke: black; stroke-width: 4; fill: none;">
+    <!-- Base e Poste (Sempre visíveis) -->
+    <line x1="20" y1="230" x2="100" y2="230" />
+    <line x1="60" y1="230" x2="60" y2="20" />
+    <line x1="60" y1="20" x2="140" y2="20" />
+    <line x1="140" y1="20" x2="140" y2="50" />
+
+    <!-- Partes do Boneco (Começam escondidas com style="display: none;") -->
+    <!-- 1. Cabeça -->
+    <circle id="parte-1" cx="140" cy="70" r="20" style="display: none;" />
+    <!-- 2. Tronco -->
+    <line id="parte-2" x1="140" y1="90" x2="140" y2="150" style="display: none;" />
+    <!-- 3. Braço Esquerdo -->
+    <line id="parte-3" x1="140" y1="110" x2="110" y2="130" style="display: none;" />
+    <!-- 4. Braço Direito -->
+    <line id="parte-4" x1="140" y1="110" x2="170" y2="130" style="display: none;" />
+    <!-- 5. Perna Esquerda -->
+    <line id="parte-5" x1="140" y1="150" x2="115" y2="190" style="display: none;" />
+    <!-- 6. Perna Direita -->
+    <line id="parte-6" x1="140" y1="150" x2="165" y2="190" style="display: none;" />
+</svg>
+
+
+
+
+    <input type="text" id="campo-digito" placeholder="Digite a Senha">
+    <button id="btn-testar">Testar</button>
+    <div id="status"></div>
+    <script src="java.js"></script>
+</body>
+</html>
